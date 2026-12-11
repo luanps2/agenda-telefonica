@@ -13,6 +13,7 @@ namespace AgendaTelefonica.UI
     /// Formulário principal da Agenda Telefônica.
     /// Responsável pela interação com o usuário e acionamento das operações de CRUD.
     /// </summary>
+    /// exemplo para o GIT
     public partial class Form1 : Form
     {
         private readonly IAgendaAppService _appService;

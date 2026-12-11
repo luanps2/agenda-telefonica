@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AgendaTelefonica.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5c9bf295f358ac20a2c3941cc260a54215119388")]
 [assembly: System.Reflection.AssemblyProductAttribute("AgendaTelefonica.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AgendaTelefonica.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

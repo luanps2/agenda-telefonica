@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/Itens de Solução/">
+    <File Path=".gitignore" />
+  </Folder>
   <Project Path="AgendaTelefonica.Application/AgendaTelefonica.Application.csproj" />
   <Project Path="AgendaTelefonica.Domain/AgendaTelefonica.Domain.csproj" />
   <Project Path="AgendaTelefonica.Infrastructure/AgendaTelefonica.Infrastructure.csproj" />
